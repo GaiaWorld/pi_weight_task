@@ -58,6 +58,16 @@ impl<T, D> Deque<T, D> {
             data,
         }
     }
+    pub fn with_lock(weight_type: WeightType, data: D) -> Self {
+        Deque {
+            deque: Default::default(),
+            weight_type,
+            weight_index: usize::MAX,
+            lock_state: Some(true),
+            old_deque_len: 0,
+            data,
+        }
+    }
     /// 获得权重类型
     pub fn weight_type(&self) -> WeightType {
         self.weight_type

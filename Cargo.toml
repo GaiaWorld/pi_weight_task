@@ -1,6 +1,6 @@
 [package]
 name = "pi_weight_task"
-version = "0.3.0"
+version = "0.4.0"
 authors = ["suncy <suncy@gmail.com>"]
 edition = "2021"
 description = "任务池"
