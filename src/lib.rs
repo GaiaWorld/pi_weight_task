@@ -76,6 +76,10 @@ impl<T, D> Deque<T, D> {
     pub fn lock_state(&self) -> Option<bool> {
         self.lock_state
     }
+    /// 获得队列长度
+    pub fn queue_len(&self) -> usize {
+        self.deque.len()
+    }
     /// 获得队列状态
     pub fn state(&self) -> DequeState {
         DequeState {
