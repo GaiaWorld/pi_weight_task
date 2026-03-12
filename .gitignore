@@ -4,3 +4,5 @@
 /.cargo
 /Cargo.lock
 /.idea
+/AGENTS.md
+/scripts
